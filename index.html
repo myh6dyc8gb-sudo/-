@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Калькулятор</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        input[type="radio"] {
+            margin-right: 5px;
+        }
+        input[type="button"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+        input[type="button"]:hover {
+            background-color: #45a049;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            text-align: center;
+            padding: 15px;
+            background-color: #e8f5e9;
+            border-radius: 4px;
+            display: none;
+        }
+        #result.show {
+            display: block;
+        }
+        p {
+            margin: 10px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Калькулятор</h1>
+
+<p>Введіть числа</p>
+
+<form>
+
+Перше число:<br>
+<input type="text" name="first" id="first1" placeholder="Введіть число"><br>
+
+Друге число:<br>
+<input type="text" name="second" id="second2" placeholder="Введіть число"><br>
+
+<p>Оберіть дію:</p>
+
+<input type="radio" id="plus" name="operation" value="+">
++<br>
+
+<input type="radio" id="minus" name="operation" value="-">
+-<br>
+
+<input type="radio" id="div" name="operation" value="/">
+/<br>
+
+<input type="radio" id="mult" name="operation" value="*">
+*<br>
+
+<input type="button" id="operation_result" value="Обчислити">
+
+</form>
+
+<p id="result"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
